@@ -1,0 +1,47 @@
+{
+ "tech": {
+  "updated": "2026-12-05 09:44",
+  "ok": true,
+  "base": "2026-09-01",
+  "rows": 14545,
+  "msg": ""
+ },
+ "severe": {
+  "updated": "2026-12-05 09:44",
+  "ok": true,
+  "base": "2024-10-31",
+  "rows": 802,
+  "msg": ""
+ },
+ "social": {
+  "updated": "2026-12-05 09:44",
+  "ok": true,
+  "base": "2026-04-14",
+  "rows": 4798,
+  "msg": ""
+ },
+ "standard": {
+  "updated": "2026-12-05 09:46",
+  "rows": 924,
+  "ok": true,
+  "msg": ""
+ },
+ "groups": {
+  "updated": "2026-12-05 09:45",
+  "base": "2026-05 지정",
+  "rows": 3506,
+  "ok": true,
+  "msg": ""
+ },
+ "green": {
+  "ok": true,
+  "msg": "",
+  "partial_rows": 0,
+  "updated": "2026-11-29 08:38",
+  "rows": 129361
+ },
+ "_run": {
+  "at": "2026-12-05 09:46",
+  "failed": 0
+ }
+}
